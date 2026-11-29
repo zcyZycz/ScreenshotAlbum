@@ -1,0 +1,2 @@
+源码包不含签名密钥 release.keystore。
+自行构建时请生成自己的 keystore 并改 build.sh。
