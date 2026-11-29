@@ -1,0 +1,35 @@
+# 签名密钥
+*.keystore
+*.jks
+keystore.properties
+release.keystore
+
+# 构建产物
+/build/
+/out/
+*.apk.tmp
+*.idsig
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+
+# 编译中间产物
+*.class
+/bin/
+/gen/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时与日志
+*.log
+*.tmp
+*.bak
