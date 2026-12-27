@@ -1,0 +1,23 @@
+name: screenshot_album
+description: "Open-source Android screenshot album organized by source app with prism_ui."
+publish_to: 'none'
+version: 7.0.0+60
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  pinyin: ^3.3.0
+  prism_ui:
+    git:
+      url: https://github.com/chen08209/prism_ui.git
+      ref: 56c7cded544e94a50071433107fa3757db9b00b3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
